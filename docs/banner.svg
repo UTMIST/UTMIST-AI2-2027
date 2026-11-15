@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="UTMIST AI Squared 2027">
+<rect width="1280" height="320" rx="20" fill="#0a1a3f"/>
+<g transform="translate(211.8 50.2) scale(1.2)" fill="none">
+<line x1="31.2206" y1="34.1281" x2="51.2206" y2="62.1281" stroke="#ffffff" stroke-width="3"/>
+<line x1="13.5357" y1="52.5989" x2="47.5357" y2="65.5989" stroke="#ffffff" stroke-width="3"/>
+<line x1="61.7339" y1="69.6918" x2="102.734" y2="92.6918" stroke="#ffffff" stroke-width="3"/>
+<line x1="98.4727" y1="58.715" x2="104.473" y2="89.715" stroke="#ffffff" stroke-width="3"/>
+<line x1="94.3205" y1="57.4653" x2="62.3205" y2="64.4653" stroke="#ffffff" stroke-width="3"/>
+<line x1="125.636" y1="62.4552" x2="101.636" y2="56.4552" stroke="#ffffff" stroke-width="3"/>
+<line x1="128.213" y1="67.8823" x2="112.213" y2="89.8823" stroke="#ffffff" stroke-width="3"/>
+<line x1="146.797" y1="139.896" x2="114.797" y2="96.8955" stroke="#ffffff" stroke-width="3"/>
+<path d="M131.5 168L111.563 100.429" stroke="#ffffff" stroke-width="3"/>
+<line x1="95.4994" y1="14.9572" x2="96.4994" y2="49.9572" stroke="#ffffff" stroke-width="3"/>
+<line x1="98.2481" y1="12.1679" x2="128.248" y2="57.1679" stroke="#ffffff" stroke-width="3"/>
+<line x1="98.5529" y1="12.6056" x2="156.553" y2="35.6056" stroke="#ffffff" stroke-width="3"/>
+<line x1="137.967" y1="61.9125" x2="157.967" y2="42.9125" stroke="#ffffff" stroke-width="3"/>
+<line x1="170" y1="39.5" x2="188" y2="39.5" stroke="#ffffff" stroke-width="3"/>
+<line x1="163.474" y1="46.7236" x2="172.474" y2="94.7236" stroke="#ffffff" stroke-width="3"/>
+<line x1="136.044" y1="67.9226" x2="168.044" y2="98.9226" stroke="#ffffff" stroke-width="3"/>
+<line x1="131.462" y1="69.6658" x2="147.462" y2="139.666" stroke="#ffffff" stroke-width="3"/>
+<path d="M190.5 40L176.454 94.37" stroke="#ffffff" stroke-width="3"/>
+<line x1="15.9553" y1="102.924" x2="49.9553" y2="69.9236" stroke="#ffffff" stroke-width="3"/>
+<line x1="55.788" y1="61.1162" x2="90.788" y2="13.1162" stroke="#ffffff" stroke-width="3"/>
+<path d="M14.0003 112C64 160 114.5 117 132 169" stroke="#ffffff" stroke-width="3"/>
+<path d="M5.49951 56.9773C-1 84 7.49951 100.977 7.49951 100.977" stroke="#ffffff" stroke-width="3"/>
+<path d="M32 23.5C32 23.5 53.3192 12.1601 88.0385 8.64865" stroke="#ffffff" stroke-width="3"/>
+<line x1="170.374" y1="104.601" x2="156.374" y2="136.601" stroke="#ffffff" stroke-width="3"/>
+<line x1="179.921" y1="102.816" x2="188.921" y2="109.816" stroke="#ffffff" stroke-width="3"/>
+<path d="M189 120.5C189 120.5 178.5 132.5 160.291 140.407" stroke="#ffffff" stroke-width="3"/>
+<path d="M195 41C199.747 47.4955 213.965 71.4416 197.001 110.029" stroke="#ffffff" stroke-width="3"/>
+<path d="M22.0136 32.1057C15.5 37.5 11 45 11 45" stroke="#ffffff" stroke-width="3"/>
+<path d="M102 7.99998C166.658 7.3937 187.002 30.0004 187.002 30.0004" stroke="#ffffff" stroke-width="3"/>
+<circle cx="8" cy="51" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="27" cy="28" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="55" cy="67" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="95" cy="8" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="192" cy="35" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="194" cy="115" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="132" cy="63" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="153" cy="143" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="132" cy="175" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="109" cy="94" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="11" cy="107" r="6.5" stroke="#ffffff" stroke-width="3"/>
+<circle cx="97" cy="55" r="6.5" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+<circle cx="163" cy="39" r="6.5" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+<circle cx="174" cy="99" r="6.5" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#ffffff">
+<text x="508.2" y="172" font-size="88" font-weight="700">UTMIST AI<tspan dy="-34" font-size="48">2</tspan></text>
+<text x="512.2" y="226" font-size="30" font-weight="500" letter-spacing="10">2027</text>
+</g>
+</svg>

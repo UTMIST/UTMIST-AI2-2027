@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# training and match outputs
+checkpoints/
+runs/
+logs/
+monitor.csv
+*.mp4
+*.zip
+*.pt
+*.pth
+*.ckpt
