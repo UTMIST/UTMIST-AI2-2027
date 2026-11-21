@@ -1,0 +1,51 @@
+name: Feature request
+description: Suggest a new feature or an improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what is in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What you would like to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you have tried.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Game (ai2.game)
+        - Agents (ai2.agents)
+        - Training (ai2.training)
+        - Match (ai2.match)
+        - Tournament (ai2.tournament)
+        - User scripts (user)
+        - Docs or tooling
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: impact
+    attributes:
+      label: Impact
+      description: Tick any that apply; these changes need extra care.
+      options:
+        - label: Changes game mechanics (golden fixtures would need re-recording)
+        - label: Changes the observation or action layout (breaks trained models)
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
